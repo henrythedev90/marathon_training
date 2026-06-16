@@ -1,8 +1,24 @@
-body {
-  font-family: var(--font-inter), sans-serif;
-}
-h1,
-.eyebrow,
-.week-num {
-  font-family: var(--font-barlow), sans-serif;
+@import "tailwindcss";
+
+@theme {
+  --color-asphalt: #1a1c1e;
+  --color-slate: #2c2f33;
+  --color-stripe: #232629;
+  --color-pace-gold: #e8b84b;
+  --color-easy-blue: #4a9eca;
+  --color-tempo-red: #e05c4b;
+  --color-long-green: #52b788;
+  --color-hill-purple: #9b72cf;
+  --color-rest-muted: #4a4e54;
+  --color-text-main: #e8e9ea;
+  --color-text-dim: #8a8f96;
+  --color-text-label: #b0b5bc;
+  --color-border: rgba(255, 255, 255, 0.07);
+  --color-interval: #f07a6a;
+  --color-interval-800: #e88a6a;
+  --color-cutdown: #6fd4a8;
+  --color-mp: #f0cc72;
+
+  --font-barlow: var(--font-barlow), sans-serif;
+  --font-inter: var(--font-inter), sans-serif;
 }

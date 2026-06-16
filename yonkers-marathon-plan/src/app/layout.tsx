@@ -1,3 +1,4 @@
+import "./globals.css";
 import { Barlow_Condensed, Inter } from "next/font/google";
 
 const barlow = Barlow_Condensed({
@@ -5,7 +6,6 @@ const barlow = Barlow_Condensed({
   weight: ["300", "400", "600", "700", "800"],
   variable: "--font-barlow",
 });
-
 const inter = Inter({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600"],
@@ -19,13 +19,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${barlow.variable} ${inter.variable}`}>
-      <body>{children}</body>
+      <body className="bg-asphalt font-inter text-[13px] leading-normal text-text-main antialiased">
+        {children}
+      </body>
     </html>
   );
 }
-
-export const metadata = {
-  title: "Yonkers Marathon — 16-Week Plan",
-  description:
-    "16-week sub-3:30 training plan for Yonkers Marathon, Sep 20, 2026",
-};
